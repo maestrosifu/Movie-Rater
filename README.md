@@ -67,6 +67,9 @@ On first launch the application will:
 | 7 | Display the total minutes watched by all users (calculated in SQL) |
 | 8 | Show how many users have watched more than one movie (calculated in SQL) |
 | 9 | Add an `Email` (TEXT) column to the User table |
+| 10 | List all users with their ID and age |
+| 11 | List all users with their email address |
+| 12 | Set or update the email address of a specific user |
 | 0 | Exit |
 
 ## Database Schema
